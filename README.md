@@ -9,6 +9,20 @@ No installation or GitHub account is required. Just open either of these links i
 - **[Play at Road Tripping Games](https://www.roadtrippinggames.com/mudroom-saloon-games)**
 - **[Play on GitHub Pages](https://stockrdb.github.io/mudroom-saloon-games)**
 
+## Screenshots
+
+![Mudroom Saloon Main Menu](screenshots/main-menu.webp)
+
+## Game Screenshots
+
+| Klondike Solitaire | Western Chess |
+| :---: | :---: |
+| ![Klondike Solitaire](screenshots/klondike-solitaire.webp) | ![Chess](screenshots/chess.webp) |
+| **Video Poker** | **Blackjack** |
+| ![Video Poker](screenshots/video-poker.webp) | ![Blackjack](screenshots/blackjack.webp) |
+| **Mahjong Solitaire** | **Hangman** |
+| ![Mahjong](screenshots/mahjong.webp) | ![Hangman](screenshots/hangman.webp) |
+
 ## The Story Behind the Project
 
 We have an Old West-themed bar in our house, the "Mudroom Saloon". We have a couple of original MegaTouch arcade machines in there that our family loves to play. Unfortunately, one of the machines broke, so I decided to build my own modern replacement--focusing on classic games that all ages love to play: Solitaire, Chess, Blackjack, Video Poker, Mahjong Solitaire, and Hangman.
