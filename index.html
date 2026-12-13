@@ -32,7 +32,7 @@
       <header class="text-center">
         <div class="stars" aria-hidden="true">&#9733; &#9733; &#9733;</div>
         <h1 class="title">Mudroom Saloon Games</h1>
-        <div class="ribbon"><span>By Robert D. Bruce</span></div>
+        <div class="ribbon" id="infoBtn" role="button" tabindex="0" aria-label="About this project"><span>By Robert D. Bruce</span></div>
       </header>
 
       <nav class="row g-4 justify-content-center games">
@@ -186,6 +186,27 @@
     </div>
   </main>
 
+  <div class="info-overlay" id="infoOverlay" hidden>
+    <div class="info-box" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+      <h2 id="infoTitle">About</h2>
+      <p>Mudroom Saloon Games is a free, open-source project created by Robert D. Bruce and released under the MIT License.</p>
+      <p>Want to build your own touchscreen arcade machine? The complete source code and info is available on GitHub:</p>
+      <p class="info-link">github.com/stockrdb/mudroom-saloon-games</p>
+      <button type="button" class="info-close" id="infoClose">Close</button>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    var ov = document.getElementById('infoOverlay');
+    var rb = document.getElementById('infoBtn');
+    rb.addEventListener('click', function () { ov.hidden = false; });
+    rb.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ov.hidden = false; } });
+    document.getElementById('infoClose').addEventListener('click', function () { ov.hidden = true; });
+    ov.addEventListener('click', function (e) { if (e.target === ov) ov.hidden = true; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ov.hidden = true; });
+  })();
+  </script>
   <script>
     // Use images/white-king.png for the chess button if it exists; otherwise keep the drawn pawn.
     (() => {

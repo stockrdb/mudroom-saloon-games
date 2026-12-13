@@ -25,7 +25,7 @@ No installation or GitHub account is required. Just open either of these links i
 
 ## The Story Behind the Project
 
-We have an Old West-themed bar in our house, the "Mudroom Saloon". We have a couple of original MegaTouch arcade machines in there that our family loves to play. Unfortunately, one of the machines broke, so I decided to build my own modern replacement--focusing on classic games that all ages love to play: Solitaire, Chess, Blackjack, Video Poker, Mahjong Solitaire, and Hangman.
+We have an Old West-themed bar in our house, the "Mudroom Saloon". We have a couple of original MegaTouch arcade machines in there that our family loves to play. Unfortunately, one of the machines broke, so I decided to build my own modern replacement--focusing on classic games that we all enjoy playing: Solitaire, Chess, Blackjack, Video Poker, Mahjong Solitaire, and Hangman.
 
 The idea was to recreate the fun of a classic countertop touchscreen arcade machine while giving the games and interface a distinctive Old West personality that fits right in with our saloon.
 
@@ -139,6 +139,10 @@ python -m http.server 8000
 ```
 
 Then visit [http://localhost:8000](http://localhost:8000).
+
+## Bug Reports & Suggestions
+
+This is a personal hobby project and a work in progress. If you discover a bug, have a suggestion for improvement, or have an idea for another game, please [open an issue on GitHub](https://github.com/stockrdb/mudroom-saloon-games/issues). Feedback is always welcome!
 
 ## License
 
