@@ -92,3 +92,8 @@ body {
   z-index: 1000;
   cursor: pointer;
 }
+
+/* Stop Chrome back/forward swipe gestures */
+html, body {
+  overscroll-behavior-x: none;
+}

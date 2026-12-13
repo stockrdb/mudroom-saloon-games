@@ -182,3 +182,8 @@ header { padding: 1.2rem 0 1.6rem; }
   .game-btn { min-height: 120px; }
   .stars { letter-spacing: .4em; }
 }
+
+/* Stop Chrome back/forward swipe gestures */
+html, body {
+  overscroll-behavior-x: none;
+}

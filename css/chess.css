@@ -183,3 +183,8 @@ body {
 .guide-row .gt { line-height: 1.25; }
 .guide-row .gt b { color: var(--gold); font-weight: 400; }
 .guide-row .gt small { opacity: .75; }
+
+/* Stop Chrome back/forward swipe gestures */
+html, body {
+  overscroll-behavior-x: none;
+}

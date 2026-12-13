@@ -105,3 +105,8 @@ body {
 .chipbtn:disabled { opacity: .35; cursor: default; }
 .c10 { background: #2d6fb0; } .c20 { background: #2e8b57; } .c50 { background: #c0392b; } .c100 { background: #2b2b2b; }
 .tips { text-align: center; margin: .8rem 0 0; font-size: .78rem; opacity: .6; }
+
+/* Stop Chrome back/forward swipe gestures */
+html, body {
+  overscroll-behavior-x: none;
+}

@@ -123,3 +123,8 @@ body {
 .btn-act:disabled { opacity: .45; cursor: default; }
 .btn-act.deal { background: linear-gradient(#d9382b, #8a1d14); color: #fff; }
 .tips { text-align: center; margin: .8rem 0 0; font-size: .78rem; opacity: .6; }
+
+/* Stop Chrome back/forward swipe gestures */
+html, body {
+  overscroll-behavior-x: none;
+}

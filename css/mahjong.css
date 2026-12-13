@@ -50,3 +50,8 @@ body {
 
 .wood { background: linear-gradient(160deg, #5a2d15, #2e1408 70%); border: 3px solid var(--gold); color: #f5e6c8; }
 .wood .modal-title { font-family: Rye, serif; color: var(--gold); }
+
+/* Stop Chrome back/forward swipe gestures */
+html, body {
+  overscroll-behavior-x: none;
+}
