@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mudroom Saloon Games</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/menu.css" rel="stylesheet">
+</head>
+<body>
+  <!-- desert sunset backdrop -->
+  <svg class="scenery" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="600" cy="330" r="150" fill="#ffb347" opacity=".55"/>
+    <circle cx="600" cy="330" r="95" fill="#ffd27a" opacity=".7"/>
+    <path d="M0 400V300l60-10 25-45 40 5 20-35 55 8 25 40 70 5v120Z" fill="#4a1d0e"/>
+    <path d="M300 400V320l40-8 10-60h50l8 55 45 8 20-30 50 4 30 40v70Z" fill="#3a150a"/>
+    <path d="M760 400V310l35-6 15-50 55-5 10 50 50 6 20-35 60 6 25 45 100 5v74Z" fill="#4a1d0e"/>
+    <path d="M0 400V350l120-12 200 14 260-16 230 14 230-12 160 12v50Z" fill="#240c05"/>
+    <!-- saguaro cacti -->
+    <g fill="#160803">
+      <path d="M95 400V300q0-10 8-10t8 10v100zM75 345q0-18 10-18v38q-10 0-10-20zM111 330q10 0 10 16v-6q0-14-10-14z"/>
+      <path d="M1085 400V310q0-10 8-10t8 10v90zM1065 350q0-18 10-18v38q-10 0-10-20zM1101 338q10 0 10 16v-6q0-14-10-14z"/>
+    </g>
+  </svg>
+
+  <main class="cabinet">
+    <div class="screen marquee">
+      <header class="text-center">
+        <div class="stars" aria-hidden="true">&#9733; &#9733; &#9733;</div>
+        <h1 class="title">Mudroom Saloon Games</h1>
+        <div class="ribbon"><span>By Robert D. Bruce</span></div>
+      </header>
+
+      <nav class="row g-4 justify-content-center games">
+        <!-- Klondike Solitaire -->
+        <div class="col-12 col-md-6">
+          <a class="game-btn" href="solitaire.html">
+            <svg class="icon" viewBox="0 0 120 100" aria-hidden="true">
+              <g transform="rotate(-14 45 55)">
+                <rect x="18" y="12" width="52" height="74" rx="6" fill="#fff" stroke="#3b2110" stroke-width="2.5"/>
+                <text x="24" y="30" font-family="Georgia,serif" font-weight="bold" font-size="16" fill="#c0392b">K</text>
+                <text x="23" y="44" font-family="Georgia,serif" font-size="14" fill="#c0392b">&#9829;</text>
+                <text x="44" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#c0392b">&#9829;</text>
+              </g>
+              <g transform="rotate(10 78 55)">
+                <rect x="50" y="10" width="52" height="74" rx="6" fill="#fff" stroke="#3b2110" stroke-width="2.5"/>
+                <text x="56" y="28" font-family="Georgia,serif" font-weight="bold" font-size="16" fill="#1b1b1b">A</text>
+                <text x="55" y="42" font-family="Georgia,serif" font-size="14" fill="#1b1b1b">&#9824;</text>
+                <text x="76" y="66" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#1b1b1b">&#9824;</text>
+              </g>
+            </svg>
+            <span class="label">
+              <span class="name">Klondike Solitaire</span>
+              <span class="sub">Draw 1 &middot; Draw 3 &middot; Vegas</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Western Chess -->
+        <div class="col-12 col-md-6">
+          <a class="game-btn" href="chess.html" id="chessBtn">
+            <svg class="icon" viewBox="0 0 120 100" aria-hidden="true">
+              <g stroke="#3b2110" stroke-width="2.5" stroke-linejoin="round">
+                <!-- pawn -->
+                <circle cx="60" cy="38" r="13" fill="#f3e3c3"/>
+                <path d="M52 50Q56 62 46 80h28Q64 62 68 50Z" fill="#f3e3c3"/>
+                <rect x="38" y="80" width="44" height="9" rx="3" fill="#f3e3c3"/>
+                <!-- cowboy hat on the pawn -->
+                <path d="M34 34Q60 46 86 34Q90 28 83 27Q72 31 60 31Q48 31 37 27Q30 28 34 34Z" fill="#d9a55b"/>
+                <path d="M48 29Q47 15 53 12Q57 15 60 16Q63 15 67 12Q73 15 72 29Q60 33 48 29Z" fill="#d9a55b"/>
+                <path d="M47.6 25Q60 30 72.4 25L72 29Q60 33 48 29Z" fill="#6b3a1e"/>
+              </g>
+            </svg>
+            <span class="label">
+              <span class="name">Western Chess</span>
+              <span class="sub">Vs. the computer &middot; 10 levels</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Video Poker -->
+        <div class="col-12 col-md-6">
+          <a class="game-btn" href="video-poker.html">
+            <svg class="icon" viewBox="0 0 120 100" aria-hidden="true">
+              <g transform="rotate(-12 40 55)">
+                <rect x="14" y="12" width="50" height="72" rx="6" fill="#fff" stroke="#3b2110" stroke-width="2.5"/>
+                <text x="20" y="30" font-family="Georgia,serif" font-weight="bold" font-size="16" fill="#c0392b">A</text>
+                <text x="19" y="44" font-family="Georgia,serif" font-size="14" fill="#c0392b">&#9830;</text>
+                <text x="39" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#c0392b">&#9830;</text>
+              </g>
+              <g transform="rotate(8 70 52)">
+                <rect x="42" y="8" width="50" height="72" rx="6" fill="#fff" stroke="#3b2110" stroke-width="2.5"/>
+                <text x="48" y="26" font-family="Georgia,serif" font-weight="bold" font-size="16" fill="#1b1b1b">K</text>
+                <text x="47" y="40" font-family="Georgia,serif" font-size="14" fill="#1b1b1b">&#9827;</text>
+                <text x="67" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#1b1b1b">&#9827;</text>
+              </g>
+              <!-- poker chip -->
+              <g stroke="#3b2110" stroke-width="2.5">
+                <circle cx="94" cy="72" r="20" fill="#c0392b"/>
+                <circle cx="94" cy="72" r="13" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 5"/>
+                <circle cx="94" cy="72" r="7" fill="#ffd35a"/>
+              </g>
+            </svg>
+            <span class="label">
+              <span class="name">Video Poker</span>
+              <span class="sub">Jacks or Better &middot; 5-card draw</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Blackjack -->
+        <div class="col-12 col-md-6">
+          <a class="game-btn" href="blackjack.html">
+            <svg class="icon" viewBox="0 0 120 100" aria-hidden="true">
+              <g transform="rotate(-12 40 55)">
+                <rect x="14" y="12" width="50" height="72" rx="6" fill="#fff" stroke="#3b2110" stroke-width="2.5"/>
+                <text x="20" y="30" font-family="Georgia,serif" font-weight="bold" font-size="16" fill="#1b1b1b">A</text>
+                <text x="19" y="44" font-family="Georgia,serif" font-size="14" fill="#1b1b1b">&#9824;</text>
+                <text x="39" y="68" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#1b1b1b">&#9824;</text>
+              </g>
+              <g transform="rotate(10 72 52)">
+                <rect x="44" y="8" width="50" height="72" rx="6" fill="#fff" stroke="#3b2110" stroke-width="2.5"/>
+                <text x="50" y="26" font-family="Georgia,serif" font-weight="bold" font-size="16" fill="#c0392b">K</text>
+                <text x="49" y="40" font-family="Georgia,serif" font-size="14" fill="#c0392b">&#9829;</text>
+                <text x="69" y="64" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#c0392b">&#9829;</text>
+              </g>
+              <text x="96" y="94" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="26" fill="#ffd35a" stroke="#3b2110" stroke-width="1.5" paint-order="stroke">21</text>
+            </svg>
+            <span class="label">
+              <span class="name">Blackjack</span>
+              <span class="sub">Beat the dealer &middot; Pays 3 to 2</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Mahjong Solitaire -->
+        <div class="col-12 col-md-6">
+          <a class="game-btn" href="mahjong.html">
+            <svg class="icon" viewBox="0 0 120 100" aria-hidden="true">
+              <g stroke="#3b2110" stroke-width="2.5" stroke-linejoin="round">
+                <rect x="30" y="12" width="52" height="68" rx="7" fill="#2f7a52"/>
+                <rect x="24" y="6" width="52" height="68" rx="7" fill="#fff6dc"/>
+                <rect x="48" y="28" width="52" height="68" rx="7" fill="#2f7a52"/>
+                <rect x="42" y="22" width="52" height="68" rx="7" fill="#fff6dc"/>
+              </g>
+              <path d="M50 22l3 9 9.5.5-7.4 5.8 2.6 9.2L50 41l-7.7 5.5 2.6-9.2-7.4-5.8 9.5-.5z" transform="translate(-4 -2)" fill="#c0392b" stroke="#3b2110" stroke-width="1.5"/>
+              <path d="M68 40l3 9 9.5.5-7.4 5.8 2.6 9.2L68 59l-7.7 5.5 2.6-9.2-7.4-5.8 9.5-.5z" transform="translate(-4 14)" fill="#2d6fb0" stroke="#3b2110" stroke-width="1.5"/>
+            </svg>
+            <span class="label">
+              <span class="name">Mahjong Solitaire</span>
+              <span class="sub">Match the tiles &middot; 144 tiles</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Hangman -->
+        <div class="col-12 col-md-6">
+          <a class="game-btn" href="hangman.html">
+            <svg class="icon" viewBox="0 0 120 100" aria-hidden="true">
+              <g stroke="#3b2110" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M14 92H72" fill="none" stroke-width="5"/>
+                <path d="M30 92V10H78V24" fill="none" stroke-width="5" stroke="#8a5a2b"/>
+                <path d="M30 28L46 10" fill="none" stroke-width="4" stroke="#8a5a2b"/>
+                <circle cx="78" cy="34" r="8" fill="#f1c9a0"/>
+                <path d="M68 30h20M72 30Q72 20 78 20Q84 20 84 30" fill="#a9703a"/>
+                <path d="M78 42V64M78 48L68 58M78 48L88 58M78 64L70 80M78 64L86 80" fill="none" stroke="#fff6dc" stroke-width="3.5"/>
+              </g>
+            </svg>
+            <span class="label">
+              <span class="name">Hangman</span>
+              <span class="sub">Guess the mystery word</span>
+            </span>
+          </a>
+        </div>
+
+      </nav>
+
+      <footer class="statusbar">
+        <span>&#9733; Touch a game to begin</span>
+        <span id="clock">--:--</span>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    // Use images/white-king.png for the chess button if it exists; otherwise keep the drawn pawn.
+    (() => {
+      const svg = document.querySelector('#chessBtn .icon');
+      const img = new Image();
+      img.onload = () => {
+        img.className = 'icon';
+        img.alt = '';
+        img.style.height = 'clamp(80px, 18vw, 120px)';
+        img.style.objectFit = 'contain';
+        svg.replaceWith(img);
+      };
+      img.src = 'images/white-king.png';
+    })();
+
+    const clock =document.getElementById('clock');
+    const tick = () => {
+      clock.textContent = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+    };
+    tick();
+    setInterval(tick, 15000);
+  </script>
+</body>
+</html>

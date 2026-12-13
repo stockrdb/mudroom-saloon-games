@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mudroom Saloon Hangman</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/hangman.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-dark bar">
+    <div class="container-fluid">
+      <a class="btn btn-sm btn-wood" id="btnMenu" href="index.html">&#9664; Menu</a>
+      <span class="navbar-brand mb-0 mx-auto">Mudroom Saloon Hangman</span>
+      <div class="d-flex gap-2">
+        <button class="btn btn-sm btn-wood" id="btnSound" type="button">Sound: On</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-3">
+    <div class="board">
+      <div class="scene" id="scene">
+        <svg viewBox="0 0 300 330" role="img" aria-label="Gallows">
+          <!-- desert backdrop -->
+          <path d="M0 270l30-34 22 14 34-40 40 38 30-22 48 42 40-30 56 32v50H0z" fill="#b8643a" opacity=".55"/>
+          <g fill="none" stroke="#3f7a3c" stroke-linecap="round" stroke-linejoin="round" opacity=".95"><path d="M220 296V240" stroke-width="13"/><path d="M220 278H204V254" stroke-width="8"/><path d="M220 266H236V246" stroke-width="8"/><path d="M217 290V246M203 270V258M237 256V250" stroke="#5fa05a" stroke-width="2"/></g>
+          <!-- gallows -->
+          <g stroke="#2a1508" stroke-width="2.4" stroke-linejoin="round">
+            <rect x="14" y="296" width="190" height="16" rx="3" fill="#7d4524"/>
+            <rect x="46" y="38" width="14" height="260" fill="#8a5a2b"/>
+            <rect x="46" y="38" width="150" height="14" fill="#8a5a2b"/>
+            <path d="M60 104L104 52H88L60 82Z" fill="#6b3a1e"/>
+            <path d="M52 100v14M52 150v14M52 200v14M52 250v14" stroke="#5a3a1c" stroke-width="1.4" fill="none"/>
+          </g>
+          <!-- rope and noose -->
+          <g fill="none" stroke="#c9a56a" stroke-width="3.2" stroke-linecap="round">
+            <path d="M180 52V108"/>
+            <ellipse cx="180" cy="114" rx="10" ry="5"/>
+          </g>
+          <!-- the outlaw: one part for each wrong guess -->
+          <g stroke="#1a0f08" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <g id="p1" class="part">
+              <circle cx="180" cy="96" r="16" fill="#f1c9a0"/>
+              <path d="M172 94h.1M188 94h.1" stroke-width="4.6"/>
+              <path d="M173 103Q180 99 187 103" stroke-width="2.4"/>
+              <ellipse cx="180" cy="82" rx="26" ry="5.500" fill="#a9703a" stroke-width="2.4"/>
+              <path d="M165 82Q164 66 180 66Q196 66 195 82Z" fill="#a9703a" stroke-width="2.4"/>
+              <path d="M165 79H195" stroke="#3b2110" stroke-width="3"/>
+            </g>
+            <path id="p2" class="part" d="M180 112V178"/>
+            <path id="p3" class="part" d="M180 128L154 158"/>
+            <path id="p4" class="part" d="M180 128L206 158"/>
+            <path id="p5" class="part" d="M180 178L158 232"/>
+            <path id="p6" class="part" d="M180 178L202 232"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="side">
+        <div class="catline"><span id="catName"></span></div>
+        <div class="word" id="word" aria-live="polite"></div>
+        <div class="msg" id="msg"></div>
+        <div class="meter">Wrong guesses: <b id="wrongCount">0 / 6</b></div>
+        <div class="keyboard" id="keyboard"></div>
+        <div class="controls">
+          <select id="category" class="form-select form-select-sm sel" aria-label="Category"></select>
+          <button class="btn btn-sm btn-wood" id="btnHint" type="button">Hint (costs a move)</button>
+          <button class="btn btn-sm btn-wood" id="btnNew" type="button">New Word</button>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/hangman.js"></script>
+</body>
+</html>

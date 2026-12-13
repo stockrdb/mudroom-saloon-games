@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Western Chess - Mudroom Saloon Games</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/chess.css" rel="stylesheet">
+</head>
+<body>
+  <!-- piece artwork: deputy (P), mounted deputy (N), preacher (B), sheriff's jail (R), saloon madam (Q), cowboy (K) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="star" viewBox="0 0 20 20">
+        <polygon points="10,0 12.47,6.6 19.51,6.91 14,11.3 15.88,18.09 10,14.2 4.12,18.09 6,11.3 0.49,6.91 7.53,6.6"
+                 fill="#e0b84c" stroke="#7a5a00" stroke-width="1"/>
+      </symbol>
+
+      <symbol id="P" viewBox="0 0 100 100">
+        <path class="pm po" d="M24 92Q24 86 30 86H70Q76 86 76 92Z"/>
+        <path class="pm po" d="M33 86Q33 61 50 57Q67 61 67 86Z"/>
+        <circle class="ps po" cx="50" cy="45" r="9"/>
+        <path class="ph po" d="M40 36Q39 22 50 21Q61 22 60 36Q50 40 40 36Z"/>
+        <path class="ph po" d="M31 41Q50 49 69 41Q73 36 66 35Q58 38 50 38Q42 38 34 35Q27 36 31 41Z"/>
+        <use href="#star" x="43" y="62" width="14" height="14"/>
+      </symbol>
+
+      <symbol id="N" viewBox="0 0 100 100">
+        <path class="pm po" d="M24 92Q24 86 30 86H70Q76 86 76 92Z"/>
+        <path class="pm po" d="M26 86C26 72 32 62 42 54C36 54 30 50 26 44L34 26L38 12L45 24C58 22 72 30 75 48C77 64 75 78 75 86Z"/>
+        <path d="M45 24C60 24 70 34 73 48" fill="none" stroke="var(--a)" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="41" cy="34" r="2.4" fill="#111"/>
+        <circle cx="29" cy="43" r="1.6" fill="#111"/>
+        <path class="pa po" d="M56 64Q58 48 68 46Q78 48 80 64Z"/>
+        <circle class="ps po" cx="68" cy="39" r="6"/>
+        <path class="ph po" d="M61 34Q61 23 68 23Q75 23 75 34Z"/>
+        <ellipse class="ph po" cx="68" cy="34" rx="11" ry="3"/>
+        <use href="#star" x="64" y="50" width="8" height="8"/>
+      </symbol>
+
+      <symbol id="B" viewBox="0 0 100 100">
+        <path class="pm po" d="M24 92Q24 86 30 86H70Q76 86 76 92Z"/>
+        <path class="pm br po" d="M29 86Q31 60 42 55L58 55Q69 60 71 86Z"/>
+        <path d="M43 55L50 64L57 55Z" fill="#fff" stroke="var(--o)" stroke-width="2" stroke-linejoin="round"/>
+        <circle class="ps po" cx="50" cy="44" r="8.5"/>
+        <path class="ph bh po" d="M37 38Q35 22 50 5Q65 22 63 38Q50 42 37 38Z"/>
+        <path d="M50 11Q45 24 47 39M50 11Q55 24 53 39" fill="none" stroke="var(--o)" stroke-width="1.5" opacity=".55"/>
+        <path class="pa po" d="M37 38Q50 42 63 38L62.5 33Q50 37 37.5 33Z"/>
+        <path d="M50 17v11M45.5 21.5h9" stroke="#e0b84c" stroke-width="2.4" stroke-linecap="round"/>
+        <rect x="53" y="66" width="15" height="11" rx="1" fill="#4a2410" stroke="var(--o)" stroke-width="2"/>
+        <path d="M60.5 68v7M57.5 70.5h6" stroke="#e0b84c" stroke-width="1.8" fill="none"/>
+      </symbol>
+
+      <symbol id="R" viewBox="0 0 100 100">
+        <path class="pm po" d="M20 92Q20 86 26 86H74Q80 86 80 92Z"/>
+        <rect class="pm po" x="26" y="38" width="48" height="48"/>
+        <path class="pm po" d="M22 38V28H34V33H42V28H58V33H66V28H78V38Z"/>
+        <rect x="36" y="45" width="28" height="22" rx="2" fill="#151515" stroke="var(--o)" stroke-width="2"/>
+        <path d="M43 46V66M50 46V66M57 46V66" stroke="#c9c9c9" stroke-width="3"/>
+        <path class="pa po" d="M43 86V76Q50 69 57 76V86Z"/>
+        <use href="#star" x="43" y="9" width="14" height="14"/>
+      </symbol>
+
+      <symbol id="Q" viewBox="0 0 100 100">
+        <path class="pm po" d="M24 92Q24 86 30 86H70Q76 86 76 92Z"/>
+        <path class="pm po" d="M26 86Q30 62 42 55L58 55Q70 62 74 86Z"/>
+        <path d="M26 86Q32 80 38 86Q44 80 50 86Q56 80 62 86Q68 80 74 86" fill="none" stroke="var(--a)" stroke-width="3"/>
+        <path class="pa po" d="M42 55L58 55L56 67L44 67Z"/>
+        <circle class="ps po" cx="50" cy="45" r="8.5"/>
+        <path d="M41 43Q41 34 50 34Q59 34 59 43Q55 37 50 38Q45 37 41 43Z" fill="#5a2d12"/>
+        <path d="M57 30Q76 8 82 28Q74 21 66 30Z" fill="#c0392b" stroke="var(--o)" stroke-width="2" stroke-linejoin="round"/>
+        <path class="pa po" d="M40 34Q42 25 50 25Q58 25 60 34Z"/>
+        <ellipse class="pa po" cx="50" cy="35" rx="22" ry="5.5"/>
+        <circle class="pk" cx="50" cy="58" r="2.4"/>
+      </symbol>
+
+      <symbol id="K" viewBox="0 0 100 100">
+        <path class="pm po" d="M24 92Q24 86 30 86H70Q76 86 76 92Z"/>
+        <path class="pm po" d="M30 86Q30 60 50 54Q70 60 70 86Z"/>
+        <rect x="23" y="72" width="7" height="13" rx="2" fill="#2a1a0c" stroke="var(--o)" stroke-width="1.6"/>
+        <rect x="70" y="72" width="7" height="13" rx="2" fill="#2a1a0c" stroke="var(--o)" stroke-width="1.6"/>
+        <rect x="31" y="74" width="38" height="6" fill="#5a3a1a" stroke="var(--o)" stroke-width="1.6"/>
+        <rect class="pk" x="46" y="74" width="8" height="6"/>
+        <path d="M40 56L50 66L60 56Q50 52 40 56Z" fill="#c0392b" stroke="var(--o)" stroke-width="2" stroke-linejoin="round"/>
+        <circle class="ps po" cx="50" cy="43" r="10"/>
+        <path class="ph po" d="M38 37Q36 12 50 11Q64 12 62 37Q50 41 38 37Z"/>
+        <path d="M42 17Q50 24 58 17" fill="none" stroke="var(--o)" stroke-width="1.6"/>
+        <path class="pa po" d="M38.3 32Q50 36 61.7 32L62 37Q50 41 38 37Z"/>
+        <path class="ph po" d="M22 41Q50 54 78 41Q84 34 73 33Q62 37 50 37Q38 37 27 33Q16 34 22 41Z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <nav class="navbar navbar-dark bg-dark sticky-top py-1">
+    <div class="container-fluid gap-2">
+      <span class="navbar-brand mb-0 d-none d-sm-inline brand">&#9822; Western Chess</span>
+      <div class="d-flex flex-wrap gap-1 ms-auto">
+        <a id="btnMenu" href="index.html" class="btn btn-sm btn-outline-light" title="Back to the main menu">Menu</a>
+        <button id="btnNew" class="btn btn-sm btn-success">New Game</button>
+        <button id="btnUndo" class="btn btn-sm btn-outline-light" disabled>Undo</button>
+        <button id="btnHint" class="btn btn-sm btn-warning">Hint</button>
+        <button id="btnSound" class="btn btn-sm btn-outline-light" title="Sound on">&#128266;</button>
+        <button class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#guideModal">Pieces</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-xl py-3">
+    <div class="row g-3 justify-content-center">
+      <div class="col-12 col-lg-7 col-xl-8">
+        <div class="board-wrap">
+          <div id="board" class="board"></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5 col-xl-4">
+        <div class="panel">
+          <div id="status" class="status">Loading&hellip;</div>
+
+          <label for="level" class="form-label mb-1">Difficulty: <strong id="levelLabel"></strong></label>
+          <input id="level" type="range" class="form-range" min="1" max="10" step="1" value="3">
+          <div class="d-flex justify-content-between small level-ends"><span>1 &middot; Beginner</span><span>10 &middot; Expert</span></div>
+
+          <label for="colorSel" class="form-label mt-3 mb-1">You play</label>
+          <select id="colorSel" class="form-select form-select-sm">
+            <option value="w">The Law (White) &mdash; moves first</option>
+            <option value="b">The Outlaws (Black)</option>
+          </select>
+
+          <div class="captured mt-3">
+            <div id="capByYou" class="cap-row" title="Captured by you"></div>
+            <div id="capByAi" class="cap-row" title="Captured by the computer"></div>
+          </div>
+
+          <h2 class="h6 mt-3 mb-1 moves-title">Moves</h2>
+          <div id="moves" class="moves"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- pawn promotion -->
+  <div class="modal fade" id="promoModal" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center">
+        <div class="modal-header justify-content-center"><h5 class="modal-title">Your deputy made it across! Promote to:</h5></div>
+        <div class="modal-body d-flex justify-content-center gap-2 flex-wrap" id="promoChoices"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- game over -->
+  <div class="modal fade" id="overModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center">
+        <div class="modal-header justify-content-center"><h4 class="modal-title" id="overTitle"></h4></div>
+        <div class="modal-body" id="overText"></div>
+        <div class="modal-footer justify-content-center">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-success" id="btnAgain" data-bs-dismiss="modal">Play again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- piece guide -->
+  <div class="modal fade" id="guideModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Meet the posse</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body" id="guideBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/chess-engine.js"></script>
+  <script src="js/chess.js"></script>
+</body>
+</html>

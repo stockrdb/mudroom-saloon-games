@@ -1,0 +1,94 @@
+html, body { min-height: 100%; }
+body {
+  background: radial-gradient(ellipse at center, #1f8a4c 0%, #0b5a30 100%) fixed;
+  -webkit-user-select: none;
+  user-select: none;
+  overflow-x: hidden;
+}
+.status { background: rgba(0, 0, 0, .25); font-size: .9rem; }
+
+#board {
+  --cw: 100px;
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: 70vh;
+}
+
+.slot {
+  position: absolute;
+  border: 2px solid rgba(255, 255, 255, .25);
+  border-radius: calc(var(--cw) * .08);
+  background: rgba(0, 0, 0, .1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, .4);
+  font-size: calc(var(--cw) * .4);
+}
+.slot.stock { cursor: pointer; }
+
+.card-el {
+  position: absolute;
+  transform-style: preserve-3d;
+  transition: left .22s ease, top .22s ease, transform .3s ease;
+  touch-action: none;
+  cursor: pointer;
+  border-radius: calc(var(--cw) * .08);
+  font-size: calc(var(--cw) * .24);
+  font-family: Georgia, "Times New Roman", serif;
+}
+.card-el.up { transform: rotateY(180deg); }
+.card-el.dragging {
+  transition: none;
+  cursor: grabbing;
+}
+.card-el.dragging .face { box-shadow: 0 6px 12px rgba(0, 0, 0, .5); }
+.nodur .card-el { transition: none !important; }
+
+.face {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .5);
+  overflow: hidden;
+}
+.front { background: #fff; border: 1px solid #aaa; transform: rotateY(180deg); }
+.back {
+  border: calc(var(--cw) * .04) solid #fff;
+  background: #7a1f1f;
+}
+.back svg { display: block; width: 100%; height: 100%; }
+.red { color: #d32f2f; }
+.black { color: #1b1b1b; }
+
+.corner {
+  position: absolute;
+  display: flex;
+  gap: .05em;
+  line-height: 1;
+  font-weight: 700;
+}
+.corner i { font-style: normal; }
+.tl { top: .22em; left: .25em; }
+.br { bottom: .22em; right: .25em; transform: rotate(180deg); }
+.pip {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.6em;
+  line-height: 1;
+}
+
+#fx {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  cursor: pointer;
+}

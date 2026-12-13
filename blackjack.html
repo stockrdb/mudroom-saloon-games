@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mudroom Saloon Blackjack</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Special+Elite&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/blackjack.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-dark bar">
+    <div class="container-fluid">
+      <a class="btn btn-sm btn-wood" id="btnMenu" href="index.html">&#9664; Menu</a>
+      <span class="navbar-brand mb-0 mx-auto">Mudroom Saloon Blackjack</span>
+      <div class="d-flex gap-2">
+        <button class="btn btn-sm btn-wood" id="btnSound" type="button">Sound: On</button>
+        <button class="btn btn-sm btn-wood" id="btnReset" type="button">Reset</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-3">
+    <div class="machine">
+      <div class="marquee-top"><span class="star">&#9733;</span> BLACKJACK PAYS 3 TO 2 <span class="star">&#9733;</span></div>
+
+      <div class="felt">
+        <div class="zone">
+          <div class="zone-label">Dealer <span id="dealerTotal" class="tot"></span></div>
+          <div class="cards" id="dealerCards"></div>
+        </div>
+        <div class="rule">Dealer stands on all 17s</div>
+        <div class="zone">
+          <div class="hands" id="playerHands"></div>
+          <div class="zone-label">You</div>
+        </div>
+        <div class="msg" id="msg">Place your bet and press DEAL.</div>
+      </div>
+
+      <div class="readouts">
+        <div class="ro"><span>Chips</span><b id="chips">500</b></div>
+        <div class="ro"><span>Bet</span><b id="bet">0</b></div>
+        <div class="ro"><span>Last Hand</span><b id="net">0</b></div>
+      </div>
+
+      <div class="controls" id="betRow">
+        <button class="chipbtn c10" data-v="10" type="button">10</button>
+        <button class="chipbtn c20" data-v="20" type="button">20</button>
+        <button class="chipbtn c50" data-v="50" type="button">50</button>
+        <button class="chipbtn c100" data-v="100" type="button">100</button>
+        <button class="btn-act small" id="btnClear" type="button">Clear</button>
+        <button class="btn-act deal" id="btnDeal" type="button">DEAL</button>
+      </div>
+      <div class="controls d-none" id="actRow">
+        <button class="btn-act" id="btnHit" type="button">Hit</button>
+        <button class="btn-act" id="btnStand" type="button">Stand</button>
+        <button class="btn-act" id="btnDouble" type="button">Double</button>
+        <button class="btn-act" id="btnSplit" type="button">Split</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/blackjack.js"></script>
+</body>
+</html>
