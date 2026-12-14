@@ -95,16 +95,16 @@
     </defs>
   </svg>
 
-  <nav class="navbar navbar-dark bg-dark sticky-top py-1">
+  <nav class="navbar navbar-dark bar sticky-top">
     <div class="container-fluid gap-2">
-      <span class="navbar-brand mb-0 d-none d-sm-inline brand">&#9822; Western Chess</span>
-      <div class="d-flex flex-wrap gap-1 ms-auto">
-        <a id="btnMenu" href="index.html" class="btn btn-sm btn-outline-light" title="Back to the main menu">Menu</a>
-        <button id="btnNew" class="btn btn-sm btn-success">New Game</button>
-        <button id="btnUndo" class="btn btn-sm btn-outline-light" disabled>Undo</button>
-        <button id="btnHint" class="btn btn-sm btn-warning">Hint</button>
-        <button id="btnSound" class="btn btn-sm btn-outline-light" title="Sound on">&#128266;</button>
-        <button class="btn btn-sm btn-outline-light" data-bs-toggle="modal" data-bs-target="#guideModal">Pieces</button>
+      <a class="btn btn-sm btn-wood" id="btnMenu" href="index.html">&#9664; Menu</a>
+      <span class="navbar-brand mb-0 mx-auto">&#9822; Western Chess</span>
+      <div class="d-flex flex-wrap justify-content-end gap-2">
+        <button id="btnNew" class="btn btn-sm btn-wood">New Game</button>
+        <button id="btnUndo" class="btn btn-sm btn-wood" disabled>Undo</button>
+        <button id="btnHint" class="btn btn-sm btn-wood">Hint</button>
+        <button id="btnSound" class="btn btn-sm btn-wood" type="button">Sound: On</button>
+        <button class="btn btn-sm btn-wood" data-bs-toggle="modal" data-bs-target="#guideModal">Pieces</button>
       </div>
     </div>
   </nav>

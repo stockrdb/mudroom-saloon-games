@@ -403,8 +403,7 @@
 
   const soundBtn = $('btnSound');
   const showSound = () => {
-    soundBtn.textContent = muted ? '🔇' : '🔊';
-    soundBtn.title = muted ? 'Sound off' : 'Sound on';
+    soundBtn.textContent = muted ? 'Sound: Off' : 'Sound: On';
   };
   soundBtn.addEventListener('click', () => {
     muted = !muted;
